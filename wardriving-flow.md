@@ -7,12 +7,12 @@ graph TD
     B --> D[Jamming]
     C --> E{Select Target}
     D --> E{Select Target}
-    E --> F[Specified Target]
-    E --> G[GUI Selected Target]
-    E --> H[Indiscriminate Target]
-    F --> I[Wardrive!]
-    G --> I[Wardrive!]
-    H --> I[Wardrive!]
+    E --> F[Specified Target] --> I[Wardrive!]
+    E --> G[GUI Selected Target] --> J[Target Scan]
+    E --> H[Indiscriminate Target] --> J[Target Scan]
+    J --> K{Is GUI?}
+    K --> L[GUI Selection] --> I[Wardrive!]
+    K --> M[Choose Best Target] --> I[Wardrive!]
 ```
 
 * I don't think there would be target feedback in live wardriving, but perhaps an RX packet (ex: auth successful) could be used as feedback in this framework
