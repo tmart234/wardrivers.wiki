@@ -1,6 +1,7 @@
 # Flow Chart
 
 # Continuous Target Reassessment Flow Chart
+# Flow Chart
 
 ```mermaid
 graph TD
@@ -15,12 +16,6 @@ graph TD
     J --> K{Is GUI?}
     K --> L[GUI Selection] --> I[Wardrive!]
     K --> M[Choose Best Target] --> I[Wardrive!]
-    I --> N{Reassess?}
-    N --> O{Target Type}
-    O --> F[Specified Target]
-    O --> G[GUI Selected Target]
-    O --> H[Indiscriminate Target]
-    I --> N
 ```
 
 * I don't think there would be target feedback in live wardriving, but perhaps an RX packet (ex: auth successful) could be used as feedback in this framework
