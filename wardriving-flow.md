@@ -1,0 +1,12 @@
+graph TD
+    A[Start] --> B{Select Mode}
+    B --> C[Fuzzing]
+    B --> D[Jamming]
+    C --> E{Select Target}
+    D --> E{Select Target}
+    E --> F[Specified Target]
+    E --> G[GUI Selected Target]
+    E --> H[Indiscriminate Target]
+    F --> I[Wardrive!]
+    G --> I[Wardrive!]
+    H --> I[Wardrive!]
