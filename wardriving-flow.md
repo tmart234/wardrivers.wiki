@@ -1,8 +1,5 @@
 # Flow Chart
 
-# Continuous Target Reassessment Flow Chart
-# Flow Chart
-
 ```mermaid
 graph TD
     A[Start] --> B{Select Mode}
